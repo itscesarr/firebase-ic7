@@ -1,4 +1,4 @@
-# Firebase Tour: a realtime message board
+# Firebase Tour: Real Time Forum
 
 A small Expo + React Native application for learning the Firebase ideas that matter when collaborating on prototypes: Authentication, Firestore documents, and realtime updates. The app has one screen and uses React state and effects-no Redux, navigation framework, backend proxy, or production architecture detour.
 
